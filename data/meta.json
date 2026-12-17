@@ -1,0 +1,35 @@
+{
+ "api": "https://api.deadlock-api.com",
+ "endpoint": "/v1/analytics/hero-counter-stats",
+ "window_utc": [
+  "2026-11-17 00:00",
+  "2026-12-17 00:00"
+ ],
+ "params": {
+  "same_lane_filter": false,
+  "min_matches": 1,
+  "min_unix_timestamp": 1794873600,
+  "max_unix_timestamp": 1797465600
+ },
+ "brackets": {
+  "all": "no badge filter",
+  "low": "max_average_badge=56 (Initiate..Mystic)",
+  "high": "min_average_badge=81 (Oracle..Eternus)"
+ },
+ "ranks": [
+  "Obscurus",
+  "Initiate",
+  "Seeker",
+  "Acolyte",
+  "Sentinel",
+  "Mystic",
+  "Ritualist",
+  "Emissary",
+  "Oracle",
+  "Phantom",
+  "Ascendant",
+  "Eternus"
+ ],
+ "note": "Only hero_id, enemy_hero_id, wins, matches_played are kept. For each unordered pair the (i,j) row is stored and the (j,i) row is derived as wins_ji = matches - wins_ij (exact for low/high; in 'all' the API rows differ by at most 0.006%).",
+ "downloaded_at_utc": "2026-12-17"
+}

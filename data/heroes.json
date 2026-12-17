@@ -1,0 +1,222 @@
+[
+ {
+  "id": 1,
+  "name": "Infernus",
+  "in_development": false
+ },
+ {
+  "id": 2,
+  "name": "Seven",
+  "in_development": false
+ },
+ {
+  "id": 3,
+  "name": "Vindicta",
+  "in_development": false
+ },
+ {
+  "id": 4,
+  "name": "Lady Geist",
+  "in_development": false
+ },
+ {
+  "id": 6,
+  "name": "Abrams",
+  "in_development": false
+ },
+ {
+  "id": 7,
+  "name": "Wraith",
+  "in_development": false
+ },
+ {
+  "id": 8,
+  "name": "McGinnis",
+  "in_development": false
+ },
+ {
+  "id": 10,
+  "name": "Paradox",
+  "in_development": false
+ },
+ {
+  "id": 11,
+  "name": "Dynamo",
+  "in_development": false
+ },
+ {
+  "id": 12,
+  "name": "Kelvin",
+  "in_development": false
+ },
+ {
+  "id": 13,
+  "name": "Haze",
+  "in_development": false
+ },
+ {
+  "id": 14,
+  "name": "Holliday",
+  "in_development": false
+ },
+ {
+  "id": 15,
+  "name": "Bebop",
+  "in_development": false
+ },
+ {
+  "id": 16,
+  "name": "Calico",
+  "in_development": false
+ },
+ {
+  "id": 17,
+  "name": "Grey Talon",
+  "in_development": false
+ },
+ {
+  "id": 18,
+  "name": "Mo & Krill",
+  "in_development": false
+ },
+ {
+  "id": 19,
+  "name": "Shiv",
+  "in_development": false
+ },
+ {
+  "id": 20,
+  "name": "Ivy",
+  "in_development": false
+ },
+ {
+  "id": 25,
+  "name": "Warden",
+  "in_development": false
+ },
+ {
+  "id": 27,
+  "name": "Yamato",
+  "in_development": false
+ },
+ {
+  "id": 31,
+  "name": "Lash",
+  "in_development": false
+ },
+ {
+  "id": 35,
+  "name": "Viscous",
+  "in_development": false
+ },
+ {
+  "id": 50,
+  "name": "Pocket",
+  "in_development": false
+ },
+ {
+  "id": 52,
+  "name": "Mirage",
+  "in_development": false
+ },
+ {
+  "id": 58,
+  "name": "Vyper",
+  "in_development": false
+ },
+ {
+  "id": 60,
+  "name": "Sinclair",
+  "in_development": false
+ },
+ {
+  "id": 63,
+  "name": "Mina",
+  "in_development": false
+ },
+ {
+  "id": 64,
+  "name": "Drifter",
+  "in_development": false
+ },
+ {
+  "id": 65,
+  "name": "Venator",
+  "in_development": false
+ },
+ {
+  "id": 66,
+  "name": "Victor",
+  "in_development": false
+ },
+ {
+  "id": 67,
+  "name": "Paige",
+  "in_development": false
+ },
+ {
+  "id": 69,
+  "name": "The Doorman",
+  "in_development": false
+ },
+ {
+  "id": 72,
+  "name": "Billy",
+  "in_development": false
+ },
+ {
+  "id": 76,
+  "name": "Graves",
+  "in_development": false
+ },
+ {
+  "id": 77,
+  "name": "Apollo",
+  "in_development": false
+ },
+ {
+  "id": 78,
+  "name": "Deadman Danny",
+  "in_development": false
+ },
+ {
+  "id": 79,
+  "name": "Rem",
+  "in_development": false
+ },
+ {
+  "id": 80,
+  "name": "Silver",
+  "in_development": false
+ },
+ {
+  "id": 81,
+  "name": "Celeste",
+  "in_development": false
+ },
+ {
+  "id": 84,
+  "name": "Rat King",
+  "in_development": false
+ },
+ {
+  "id": 85,
+  "name": "Solomon",
+  "in_development": false
+ },
+ {
+  "id": 86,
+  "name": "Violet",
+  "in_development": true
+ },
+ {
+  "id": 87,
+  "name": "Nurse Harrow",
+  "in_development": false
+ },
+ {
+  "id": 88,
+  "name": "Baba",
+  "in_development": true
+ }
+]
